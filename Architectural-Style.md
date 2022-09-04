@@ -1,4 +1,4 @@
-# MICROSERVICES
+## MICROSERVICES
 
 The Blast Music Player is a web application that implements the microservices achitectural style in its backend. The application relies on the Spotify API, which is based on simple REST principles.
 
