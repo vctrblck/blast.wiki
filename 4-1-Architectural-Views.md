@@ -35,7 +35,17 @@ Including but not limited to:
 
 ### The physical distribution of the system, as well as the physical connections between distributed parts.
 
-\\Deployment Diagram
+* Device nodes include:
+    - Client device which can either be a mobile cellphone or a computer.
+    - Server device
+
+* Execution Environments include:
+    - Web browser running on client device
+    - Spotify server
+
+
+![DeploymentDiagramm](https://user-images.githubusercontent.com/77278297/191844540-ddd4b4f0-114b-466c-aa96-f1bcf7e3211c.jpg)
+
 ## Scenarios
 
 ### List of steps defining interactions between a role and a system to achieve some goal.
