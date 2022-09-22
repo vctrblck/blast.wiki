@@ -11,22 +11,29 @@ Including but not limited to:
 * Browsing Genres
 
 * Increasing and Decreasing the Volume
+
 ![StateDiagram](https://user-images.githubusercontent.com/77278297/191821076-af2d088d-51dc-4d9a-a500-1d4eee1180b5.jpg)
 
 
+## Development View
 
-### Development View
-
-\\Component Diagram
+### The software administration from the point of view of the programmer.
 
 
-### Process View
+## Process View
 
+###  The dynamic aspects of the system, explaining the system processes and how they communicate.
 
 \\Activity Diagram
-### Physical View
+## Physical View
+
+### The physical distribution of the system, as well as the physical connections between distributed parts.
 
 \\Deployment Diagram
-### Scenarios
+## Scenarios
+
+### List of steps defining interactions between a role and a system to achieve some goal.
+
+
 
 \\Use Case
