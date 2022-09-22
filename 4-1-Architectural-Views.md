@@ -27,6 +27,8 @@ Including but not limited to:
 * A user will type in user credentials and they will be sent to the API. If incorrect details are entered, the system wil request user credetials again. The system will be in a loop until valid credentials are entered.
 * Once valid credentials are entered, users can browse the homepage, or search songs. A request will be sent to the API with the query. API will send back a response with the requested data.
 * Once the response is received, it displays the song list. A user may press the song name and a request is sent to the API with the song ID and the song plays.
+
+
 ![SequenceDiagram](https://user-images.githubusercontent.com/77278297/191838951-419d5fa0-3937-42e7-8f3a-0e678114bdba.jpg)
 
 ## Physical View
