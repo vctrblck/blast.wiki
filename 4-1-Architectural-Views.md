@@ -63,3 +63,6 @@ Including but not limited to:
 * Users adjust the volume.
 
 ![UseCaseDiagram](https://user-images.githubusercontent.com/77278297/191828829-fa16d1e0-d09c-4057-af17-bc7459767cb3.jpg)
+![6](https://user-images.githubusercontent.com/69673967/195404916-1dfdd7dd-5e47-464c-8162-cc030cf4361a.jpeg)
+
+
