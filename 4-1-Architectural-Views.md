@@ -16,7 +16,9 @@ Including but not limited to:
 
 * Increasing and Decreasing the Volume
 
-![StateDiagram](https://user-images.githubusercontent.com/77278297/191821076-af2d088d-51dc-4d9a-a500-1d4eee1180b5.jpg)
+![State diagram](https://user-images.githubusercontent.com/101172691/195449816-e9bc3902-8156-4065-b3e9-d156b580cd95.png)
+
+
 
 
 ## Development View
@@ -65,8 +67,10 @@ User can choose to search a song, search an artist or an album. A request will b
 * Users play songs.
 
 * Users adjust the volume.
+[Scenarios PDF.pdf](https://github.com/vctrblck/blast/files/9768739/Scenarios.PDF.pdf)
 
-![UseCaseDiagram](https://user-images.githubusercontent.com/77278297/191828829-fa16d1e0-d09c-4057-af17-bc7459767cb3.jpg)
+![Blank diagram](https://user-images.githubusercontent.com/101172691/195449875-be8ca839-ef50-400c-a216-3c8e6166e6eb.png)
+
 
 
 
