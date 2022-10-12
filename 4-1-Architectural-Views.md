@@ -32,6 +32,7 @@ Including but not limited to:
 * A user will type in user credentials and they will be sent to the API. If incorrect details are entered, the system will request user credentials again. The system will be in a loop until valid credentials are entered.
 * Once valid credentials are entered, users can browse the homepage for recently released songs.
 User can choose to search a song, search an artist or an album. A request will be sent to the API with the query of the specified search. API will send back a response with the requested data. User is able to play music according to the returned tab.
+* User can choose to create a playlist and add songs to the playlist. Songs will be played in order of addition to the playlist, thus queuing the songs.
 * Once the response is received, it displays the song list. A user may press the song name and a request is sent to the API with the song ID and the song plays. User can pause the song, control the volume of the song, or choose to play the upcoming song (next and previous) .
 
 
@@ -62,11 +63,16 @@ User can choose to search a song, search an artist or an album. A request will b
 
 * Spotify API provides song metadata.
 
-* Users browse various playlists.
+* Users creates playlists.
+
+* User browses albums.
+
+* User browses artists.
 
 * Users play songs.
 
 * Users adjust the volume.
+
 [Scenarios PDF.pdf](https://github.com/vctrblck/blast/files/9768739/Scenarios.PDF.pdf)
 
 ![Blank diagram](https://user-images.githubusercontent.com/101172691/195449875-be8ca839-ef50-400c-a216-3c8e6166e6eb.png)
