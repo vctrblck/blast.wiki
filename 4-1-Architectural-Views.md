@@ -88,7 +88,7 @@ User can choose to search a song, search an artist or an album. A request will b
 
 * User loops on a song.
 
-[Scenarios PDF.pdf](https://github.com/vctrblck/blast/files/9768739/Scenarios.PDF.pdf)
+![use case](https://user-images.githubusercontent.com/101172691/198679012-8f9690f4-bccd-49e4-b605-6b781b19b9d9.png)
 
 ![Blank diagram](https://user-images.githubusercontent.com/101172691/195449875-be8ca839-ef50-400c-a216-3c8e6166e6eb.png)
 
