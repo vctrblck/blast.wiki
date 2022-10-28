@@ -16,9 +16,15 @@ Including but not limited to:
 
 * Increasing and Decreasing the Volume
 
-![State diagram](https://user-images.githubusercontent.com/101172691/195449816-e9bc3902-8156-4065-b3e9-d156b580cd95.png)
+* Continuous automated play
 
+* Playing liked songs
 
+* Seeking song by progress bar tap
+
+* Looping/ Repeating a song
+
+![State diagram (1)](https://user-images.githubusercontent.com/101172691/198678423-ca411485-96a5-4693-a30d-611fb378b7c4.png)
 
 
 ## Development View
@@ -35,8 +41,8 @@ User can choose to search a song, search an artist or an album. A request will b
 * User can choose to create a playlist and add songs to the playlist. Songs will be played in order of addition to the playlist, thus queuing the songs.
 * Once the response is received, it displays the song list. A user may press the song name and a request is sent to the API with the song ID and the song plays. User can pause the song, control the volume of the song, or choose to play the upcoming song (next and previous) .
 
+![Copy of sequence diagram](https://user-images.githubusercontent.com/101172691/198678551-538bb1ff-acf5-4ddf-a6b7-e7869ebc2fcd.png)
 
-![sequence diagram](https://user-images.githubusercontent.com/101172691/195449315-f4422d3e-4b4d-4b9a-b14c-c86ad7303762.png)
 
 ## Physical View
 
@@ -66,12 +72,21 @@ User can choose to search a song, search an artist or an album. A request will b
 * Users creates playlists.
 
 * User browses albums.
+* User browses genres
 
 * User browses artists.
 
 * Users play songs.
 
 * Users adjust the volume.
+
+* User plays favourite songs
+
+* User seeks timestamp on progress bar
+
+* User plays music continuously
+
+* User loops on a song.
 
 [Scenarios PDF.pdf](https://github.com/vctrblck/blast/files/9768739/Scenarios.PDF.pdf)
 
